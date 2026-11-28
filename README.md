@@ -1,53 +1,46 @@
-# CSE103 Lab - LAB 3: GitHub Collaboration & API Interaction
+# CSE103 Lab - LAB 3: GitHub Collaboration and API Interaction
 
 ![Last Commit](https://img.shields.io/github/last-commit/princesharma28/cse103-lab-LAB3)
 ![Language](https://img.shields.io/badge/language-Python-blue)
 ![Status](https://img.shields.io/badge/status-active-brightgreen)
 
-## Overview
-
-This repository contains lab work for **LAB 3** of the Computer Fundamentals & Career Pathways (CSE103) course at **K.R. Mangalam University**, Gurugram. It demonstrates a small Python project, Git version control, and Markdown documentation.
+Coursework repository for LAB 3 of Computer Fundamentals and Career Pathways (CSE103) at K.R. Mangalam University. It documents Git and GitHub workflows, sample API data, Python practice, and Markdown documentation.
 
 ## Repository Structure
 
 ```text
 cse103-lab-LAB3/
-|-- README.md          # Project documentation (this file)
-|-- MARKDOWN_GUIDE.md  # Markdown syntax reference
-|-- CHANGELOG.md       # Version history
-|-- main.py            # Primary Python script
-`-- .gitignore         # Files excluded from Git tracking
+|-- src/
+|   `-- main.py
+|-- tests/
+|   `-- test_main.py
+|-- docs/
+|   `-- setup.md
+|-- README.md
+|-- .gitignore
+|-- requirements.txt
+|-- MARKDOWN_GUIDE.md
+|-- CHANGELOG.md
+`-- users.json
 ```
-
-## Skills Demonstrated
-
-| Skill | Status |
-|----------------------|-------------|
-| Git initialisation | Completed |
-| Meaningful commits | Completed |
-| Remote push / pull | Completed |
-| Markdown docs | Completed |
-| API interaction | Not demonstrated in the current project |
 
 ## How to Run
 
+See [docs/setup.md](docs/setup.md) for prerequisites and setup instructions.
+
 ```bash
-git clone https://github.com/princesharma28/cse103-lab-LAB3.git
-cd cse103-lab-LAB3
-python main.py
+python3 src/main.py
 ```
 
-The script prints a short greeting and a version update to the terminal.
+## Skills Practiced
 
-## Key Learning Outcomes
-
-- Configured Git identity and initialised local repositories.
-- Created atomic commits with Conventional Commit messages.
-- Pushed and pulled changes with a GitHub remote.
-- Authored structured Markdown documentation.
+- Git branches, commits, push/pull workflows, and merge-conflict resolution
+- Python fundamentals and sample JSON data
+- Markdown documentation and repository setup
 
 ## Documentation
 
+- [Setup guide](docs/setup.md)
 - [Markdown syntax guide](MARKDOWN_GUIDE.md)
 - [Changelog](CHANGELOG.md)
 
